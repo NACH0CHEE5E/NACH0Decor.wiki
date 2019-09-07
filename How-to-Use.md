@@ -12,7 +12,7 @@ Once you have loaded into your world you will see a new recipe called the Decor 
 
 There are multiple ways to add more types to the generated list the easiest way is to use the `?decoradd` command, this command is extremely easy to use you find a block that you would like the texture on the decor types, for example, planks, you will want to put planks in your left most inventory slot and type `?decoradd` into the chatbox this will add plank variants of stairs, slabs etc. the game will require a restart after adding types (you can add multiple at once you just won't be able to use them until you restart the world)
 
-You might also want just plank stairs you can then do the same thing but type `?decoradd Stairs` this will add just stair variants of planks you can also do `?decortypes` to get a list of all the types that there are!
+You might also want just plank stairs you can then do the same thing but type `?decoradd Stairs` this will add just stair variants of planks you can also do `/decortypes` to get a list of all the types that there are!
 
 Another way to add types is to edit the files, in your savegame located in `./gamedata/savegames/YOURWORLDNAME/` there will be a file called `DecorTypes.json` you can open this file in notepad and edit it, in the file it should look something like this 
 `
